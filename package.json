@@ -1,0 +1,19 @@
+{
+  "name": "genvccaddress",
+  "version": "1.0.0",
+  "description": "GenVccAddrress Telegram",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "@grammyjs/conversations": "^1.2.0",
+    "got-scraping": "^4.0.0",
+    "grammy": "^1.21.1",
+    "p-limit": "^5.0.0",
+    "p-retry": "^6.2.0",
+    "tough-cookie": "^4.1.3"
+  }
+}
